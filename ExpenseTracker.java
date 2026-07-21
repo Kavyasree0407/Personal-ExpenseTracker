@@ -77,6 +77,7 @@ public class ExpenseTracker {
         }
     }
 
+    
     public void showTotalExpense() {
         double total = 0;
 
